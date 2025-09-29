@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>CV Processor</title></head>
+<body>
+  <h1>Upload CV</h1>
+  <form action="/api/webhook/newcv" method="POST" enctype="multipart/form-data">
+    <input type="file" name="cv" required />
+    <input type="text" name="job_id" placeholder="Offer ID (optional)" />
+    <button>Submit</button>
+  </form>
+</body>
+</html>

@@ -1,0 +1,15 @@
+:80 {
+    encode gzip
+
+    # Optional basic auth
+    # Generate a hash: docker run --rm caddy caddy hash-password --plaintext "ChangeMe!"
+    # @files path /files/*
+    # basicauth @files {
+    #     recruiter JDJhJDEwJH...<BCRYPT_HASH>...
+    # }
+
+    handle_path /files/* {
+        root * /srv/output
+        file_server browse
+    }
+}

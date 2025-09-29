@@ -1,0 +1,87 @@
+services:
+  n8n:
+    # Your custom image already includes mammoth/pandoc
+    image: n8n-mammoth-pandoc
+    container_name: n8n
+    restart: unless-stopped
+    depends_on: [postgres]
+    ports:
+      - "5678:5678"               # n8n UI + Form Trigger on LAN
+    env_file: [.env]
+    environment:
+      # Core URLs (come from .env)
+      - N8N_HOST=${N8N_HOST}
+      - N8N_PORT=5678
+      - N8N_PROTOCOL=${N8N_PROTOCOL}
+      - WEBHOOK_URL=${WEBHOOK_URL}
+      - PUBLIC_BASE_URL=${PUBLIC_BASE_URL}
+
+      # UI protection + cookie behavior on HTTP vs HTTPS
+      - N8N_BASIC_AUTH_ACTIVE=${N8N_BASIC_AUTH_ACTIVE}
+      - N8N_USER=${N8N_USER}
+      - N8N_PASS=${N8N_PASS}
+      - N8N_SECURE_COOKIE=${N8N_SECURE_COOKIE}
+
+      # Logging / execution storage
+      - N8N_LOG_LEVEL=${N8N_LOG_LEVEL}
+      - N8N_DIAGNOSTICS_ENABLED=${N8N_DIAGNOSTICS_ENABLED}
+      - EXECUTIONS_DATA_SAVE_ON_SUCCESS=${EXECUTIONS_DATA_SAVE_ON_SUCCESS}
+      - EXECUTIONS_DATA_SAVE_ON_ERROR=${EXECUTIONS_DATA_SAVE_ON_ERROR}
+      - N8N_PAYLOAD_SIZE_MAX=${N8N_PAYLOAD_SIZE_MAX}
+
+      # Timezone
+      - GENERIC_TIMEZONE=${GENERIC_TIMEZONE}
+
+      # Database
+      - DB_TYPE=postgresdb
+      - DB_POSTGRESDB_HOST=postgres
+      - DB_POSTGRESDB_PORT=5432
+      - DB_POSTGRESDB_DATABASE=n8n
+      - DB_POSTGRESDB_USER=n8n
+      - DB_POSTGRESDB_PASSWORD=${POSTGRES_PASSWORD}
+    volumes:
+      - ./n8n-data:/home/node/.n8n      # n8n config & DB cache
+      - ./data:/data                    # your inputs/outputs
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:5678/healthz"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+
+  reverse-proxy:
+    # Serves /files/* from ./data/output (read-only)
+    image: caddy:latest
+    container_name: caddy
+    restart: unless-stopped
+    depends_on: [n8n]
+    ports:
+      - "80:80"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./data/output:/srv/output:ro
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost/files/"]
+      interval: 30s
+      timeout: 5s
+      retries: 10
+
+  postgres:
+    image: postgres:15
+    container_name: postgres
+    restart: unless-stopped
+    env_file: [.env]
+    environment:
+      - POSTGRES_DB=n8n
+      - POSTGRES_USER=n8n
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
+    volumes:
+      - ./postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U n8n -d n8n"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+
+networks:
+  default:
+    name: hrnet

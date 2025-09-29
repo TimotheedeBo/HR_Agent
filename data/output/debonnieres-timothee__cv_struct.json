@@ -1,0 +1,111 @@
+{
+  "professional_title": "ETUDIANT EN ECOLE D’INGENIEUR",
+  "email": "debonnieres.timothee@gmail.com",
+  "phone": "06 41 37 92 23",
+  "location": "25 boulevard de Lorraine\n59800 Lille",
+  "technical_skills": [
+    "Bonne maîtrise de Git Bash et maitrise basique d’Angular et Docker.",
+    "Bonne maitrise du langage Java et des fonctionnalités de Spring.",
+    "Maitrise basique des langages Python, OCaml, C, Kotlin, HTML, CSS, SQL, NoSQL (MongoDB, ElasticSearch), Typescript, JSON et Javascript."
+  ],
+  "languages": [
+    {
+      "name": "Français",
+      "level": "Natif"
+    },
+    {
+      "name": "Anglais",
+      "level": "Bilingue (TOEIC 990/990)"
+    },
+    {
+      "name": "Allemand",
+      "level": "Intermédiaire (niveau B1)"
+    },
+    {
+      "name": "Espagnol",
+      "level": "Débutant (niveau A1)"
+    }
+  ],
+  "education": [
+    {
+      "title": "Ecole d’ingénieurs HEI",
+      "institution": "HEI, Lille",
+      "start": "2023",
+      "end": "2026",
+      "date_range": "2023 (- 2026)",
+      "location": "Lille",
+      "description": "Actuellement en 2ème année d’une formation de 3 ans menant à un diplôme d’ingénieur généraliste avec spécialisation en informatique."
+    },
+    {
+      "title": "Classe préparatoire Godefroy de Bouillon",
+      "institution": "Godefroy de Bouillon, Clermont Ferrand",
+      "start": "2020",
+      "end": "2023",
+      "date_range": "2020-2023",
+      "location": "Clermont Ferrand",
+      "description": "3 ans d’études préparatoires aux concours d’entrées aux grandes écoles d’ingénieurs en spécialité Maths - Physique."
+    },
+    {
+      "title": "Lycée Saint Bonnet de Galaure",
+      "institution": "Lycée Saint Bonnet de Galaure, Drôme",
+      "start": "2017",
+      "end": "2020",
+      "date_range": "2017-2020",
+      "location": "Drôme",
+      "description": "Baccalauréat scientifique avec spécialisation en Maths mention bien."
+    }
+  ],
+  "experiences": [
+    {
+      "title": "Stage chez Proges Plus",
+      "company": "Proges Plus",
+      "location": "Lyon",
+      "start": "Février 2018",
+      "end": "Février 2018",
+      "date_range": "Février 2018",
+      "description": "Assistance à la mise en oeuvre d’un logiciel de gestion de production. Démonstration aux clients d’une douchette de suivi de production en atelier."
+    },
+    {
+      "title": "Stage dans une franchise Irrijardin",
+      "company": "Irrijardin (franchise)",
+      "location": "Lyon",
+      "start": "Juin 2024",
+      "end": "Juillet 2024",
+      "date_range": "Juin - Juillet 2024",
+      "description": "Conseil aux clients. Vente et catalogage de produits d’entretien de piscine."
+    },
+    {
+      "title": "Travail agricole",
+      "location": "Ferme en Suisse",
+      "start": "Février 2017",
+      "end": "Février 2017",
+      "date_range": "Février 2017",
+      "description": "Soins aux animaux. Moisson et stockage des foins."
+    },
+    {
+      "title": "Stage développement IA",
+      "location": "Lisbonne, Portugal",
+      "start": "Juin 2025",
+      "end": "Aout 2025",
+      "date_range": "Juin - Aout 2025",
+      "description": "Développement et entrainement d’IA générative."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Projet de développement d’application",
+      "date_range": "Octobre - Décembre 2024",
+      "description": "Projet de développement d’application utilisant Java, Spring, SQL, HTML, CSS et Git Bash. Gestion d’utilisateurs. Enregistrement et inscription d'évènements associatifs. Développement en collaboration avec d’autres étudiants.",
+      "tech_stack": [
+        "Java",
+        "Spring",
+        "SQL",
+        "HTML",
+        "CSS",
+        "Git Bash"
+      ]
+    }
+  ],
+  "additional_information": "- Nom: Timothée de Bonnières\n- Sports: Rugby, Natation, Course et Musculation\n- Danse: Rock acrobatique\n- Esport: League of Legends, Age of Empires II\n- Échecs: 1700 ELO\n- Scoutisme: 11 ans dont 3 en tant que chef",
+  "technical_skills_str": "Bonne maîtrise de Git Bash et maitrise basique d’Angular et Docker. • Bonne maitrise du langage Java et des fonctionnalités de Spring. • Maitrise basique des langages Python, OCaml, C, Kotlin, HTML, CSS, SQL, NoSQL (MongoDB, ElasticSearch), Typescript, JSON et Javascript."
+}

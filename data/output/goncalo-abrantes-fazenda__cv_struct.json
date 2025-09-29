@@ -1,0 +1,137 @@
+{
+  "professional_title": "AI/ML Developer",
+  "email": "goncalo_af@hotmail.com",
+  "phone": "(+351) 934520406",
+  "location": "Rua Santo António De Bolonha, 21, 2º Esquerdo, 2625-249, Póvoa Sta Iria, Portugal",
+  "technical_skills": [
+    "Python (computer programming)",
+    "Text Mining",
+    "Machine Learning",
+    "NLP",
+    "Unsupervised learning",
+    "AI & ML",
+    "AI Chatbots"
+  ],
+  "soft_skills": [
+    "Good speaking skills acquired through several given lectures.",
+    "Good communication skills with different English accents due to 2 years of participation in the ERASMUS + VETA project.",
+    "Leadership, team spirit and team sacrifice",
+    "Good leadership skills, good spirit of sacrifice, and team spirit obtained from being the Vice-President of Núcleo de Informática at FCT-NOVA."
+  ],
+  "tools_and_technologies": [
+    "Arduino",
+    "arduinos",
+    "sensors",
+    "Thinger.io",
+    "LoRa (Long Range)",
+    "GPS",
+    "LLM's",
+    "LangGraph Framework",
+    "WiFi",
+    "Amazon Redshift",
+    "AWS"
+  ],
+  "languages": [
+    {
+      "name": "Portuguese",
+      "level": "Mother tongue"
+    },
+    {
+      "name": "English",
+      "level": "LISTENING C2 READING C1 WRITING C1; SPOKEN PRODUCTION B2 SPOKEN INTERACTION C1"
+    },
+    {
+      "name": "Spanish",
+      "level": "LISTENING A2 READING A2 WRITING A1; SPOKEN PRODUCTION A2 SPOKEN INTERACTION A2"
+    }
+  ],
+  "education": [
+    {
+      "title": "Masters in Computer Science and Engineering",
+      "institution": "NOVA School of Science and Technology",
+      "start": "09/2019",
+      "end": "12/2022",
+      "date_range": "[ 09/2019 – 12/2022 ]",
+      "location": "City: Almada | Country: Portugal",
+      "description": "Field(s) of study: Computer Science and Engineering | Level in EQF: EQF level 7 | Thesis: Attribute Selection for Unsupervised and Language Independent Classification of Documents\nThe main goal of the thesis was to build a system capable of mining features from corpora in an unsupervised manner, in order to correctly cluster the documents and to classify new document entries to the system."
+    },
+    {
+      "title": "Bachelors in Computer Science and Engineering",
+      "institution": "NOVA School of Science and Technology",
+      "start": "09/2016",
+      "end": "06/2019",
+      "date_range": "[ 09/2016 – 06/2019 ]",
+      "location": "City: Almada | Country: Portugal |"
+    }
+  ],
+  "experiences": [
+    {
+      "title": "Intern",
+      "company": "Decskill",
+      "location": "City: Lisbon | Country: Portugal",
+      "start": "10/10/2019",
+      "end": "04/04/2020",
+      "date_range": "[ 10/10/2019 – 04/04/2020 ]",
+      "description": "Integrated in a team of a project that aimed to provide correct geographical localization of farm machinery in a big winery through the use of ubiquitous electronics and LoRa (Long Range) communication for GPS coordinates.",
+      "tech_stack": [
+        "LoRa (Long Range)",
+        "GPS"
+      ]
+    },
+    {
+      "title": "AI/ML Engineer",
+      "company": "Decskill",
+      "location": "City: Lisbon | Country: Portugal",
+      "start": "05/2023",
+      "end": "06/2025",
+      "date_range": "[ 05/2023 – 06/2025 ]",
+      "description": "Responsible for the Research & Development of several solutions leveraging AI/ML techniques, primarily regarding NLP or Agentic Chatbots.",
+      "tech_stack": [
+        "AI/ML",
+        "NLP",
+        "Agentic Chatbots"
+      ]
+    },
+    {
+      "title": "AI/ML Developer",
+      "company": "Decskill",
+      "location": "City: Lisbon | Country: Portugal",
+      "start": "06/2025",
+      "end": "Current",
+      "date_range": "[ 06/2025 – Current ]"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Data collection platform with arduino - calculating the speed of a moving object",
+      "description": "Simple track with sensors and arduinos, calculates the speed at which an object (either a car or a ball) passes through gates and computes the speed.",
+      "tech_stack": [
+        "arduinos",
+        "sensors"
+      ]
+    },
+    {
+      "name": "Mini Weather Station utilizing Thinger.io platform for data analysis and display",
+      "description": "Currently installed at my previous school the weather station monitors humidity, current temperature and atmospheric pressure, and sends the data through WiFi for display at the Thinger.io platform.",
+      "tech_stack": [
+        "Thinger.io",
+        "WiFi"
+      ]
+    },
+    {
+      "name": "Local LLM-powered academic paper summarizer and topic extractor",
+      "description": "Leverages LLM's and LangGraph Framework to extract and summarize the most important topics from academic research papers",
+      "tech_stack": [
+        "LLM's",
+        "LangGraph Framework"
+      ]
+    }
+  ],
+  "certifications": [
+    "[ 05/2015 ] Cambridge English Level 1 Certificate in ESOL International (Preliminary) - Pass with Distinction (level B2); Awarding institution: University of Cambridge"
+  ],
+  "additional_information": "- Name: Gonçalo Abrantes Fazenda\n- Gender: Male\n- Date of birth: 12/01/1999\n- Nationality: Portuguese\n\n- Networks & Memberships:\n  - [ 08/08/2019 – 13/08/2020 ] Vice-President Núcleo de Informática FCT/UNL\n  - [ 06/10/2018 – 08/08/2019 ] Member of the Project and Image team Núcleo de Informática FCT/UNL\n\n- Driving licence:\n  - Cars: B 08/06/2018 – 12/06/2031\n\n- Conferences & Seminars:\n  - [ 24/11/2021 – 26/11/2021 ] TechShareDay 2021 (TSD2021)\n    - IoT and Artificial Intelligence themed webinars from different industrial sectors and applications.\n    - Webinars Attended:\n      - Artificial Intelligence applied to Human Health\n      - From data to knowledge to action: Machine Learning in the biomedical field\n      - Open Data for Smart Cities and Public Administration\n      - From data analysis to industrial applications\n      - IoT and Artificial Intelligence applied to intelligent transportation system\n    - Link: https://events.knowledge-share.eu/tech-share-day-2021-iot-intelligenza-artificiale/\n  - [ 25/10/2021 – 26/10/2021 ] AWS Machine Learning & Analytics Innovation Webinar Series\n    - Webinars regarding Machine Learning and Artifical Intelligence integrated in Amazon Web Services (AWS)\n    - Webinars Attended:\n      - Create, train, and deploy machine learning (ML) models with Amazon Redshift using familiar SQL commands\n      - Access deeper insights with Machine Learning in your dashboards\n      - Analytics & AIML for Citizen Datascientists and Business Analysts\n      - Building a global ML Platform with AWS",
+  "technical_skills_str": "Python (computer programming) • Text Mining • Machine Learning • NLP • Unsupervised learning • AI & ML • AI Chatbots",
+  "soft_skills_str": "Good speaking skills acquired through several given lectures. • Good communication skills with different English accents due to 2 years of participation in the ERASMUS + VETA project. • Leadership, team spirit and team sacrifice • Good leadership skills, good spirit of sacrifice, and team spirit obtained from being the Vice-President of Núcleo de Informática at FCT-NOVA.",
+  "tools_and_technologies_str": "Arduino • arduinos • sensors • Thinger.io • LoRa (Long Range) • GPS • LLM's • LangGraph Framework • WiFi • Amazon Redshift • AWS"
+}

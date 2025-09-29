@@ -1,0 +1,11 @@
+node_modules/
+.env
+*.sqlite
+*.log
+*.bak
+n8n-data/database.sqlite
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+postgres/
